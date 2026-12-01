@@ -7,8 +7,12 @@ public class PersonValidator : AbstractValidator<Person>
 {
     public PersonValidator()
     {
-        RuleFor(x => x.FirstName).NotEmpty();
-        RuleFor(x => x.LastName).NotEmpty();
-        RuleFor(x => x.EmailAddress).NotEmpty().EmailAddress();
+        RuleFor(x => x.FirstName).NotEmpty()
+            .WithMessage("{PropertyName} must not be empty.");
+        RuleFor(x => x.LastName).NotEmpty()
+            .WithMessage("{PropertyName} must not be empty.");
+        RuleFor(x => x.EmailAddress).NotEmpty()
+            .WithMessage("{PropertyName} must not be empty.")
+            .EmailAddress();
     }
 }
