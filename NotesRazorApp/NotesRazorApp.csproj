@@ -49,6 +49,8 @@
 		<PackageReference Include="Serilog.Extensions.Logging.File" Version="3.0.0" />
 		<PackageReference Include="Serilog.Sinks.Console" Version="6.0.0" />
 		<PackageReference Include="Serilog.Sinks.File" Version="7.0.0" />
+		<PackageReference Include="Microsoft.Build" Version="17.10.46" />
+		<PackageReference Include="NuGet.Protocol" Version="6.11.2" />
 	</ItemGroup>
 
 

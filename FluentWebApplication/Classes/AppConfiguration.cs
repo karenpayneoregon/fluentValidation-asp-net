@@ -60,4 +60,3 @@ public sealed class AppConfiguration
         Timeout = settings.Timeout;
     }
 }
-

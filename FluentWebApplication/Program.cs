@@ -7,6 +7,8 @@ using Serilog;
 using Serilog.Sinks.SystemConsole.Themes;
 using System.Diagnostics;
 using FluentWebApplication.Models.Configuration;
+using Microsoft.Extensions.Options;
+using FluentWebApplication.Validators;
 
 namespace FluentWebApplication;
 
@@ -18,6 +20,14 @@ public class Program
 
         // Add services to the container.
         builder.Services.AddRazorPages();
+
+        builder.Services
+            .AddOptions<MyOptions>()
+            .Bind(builder.Configuration.GetSection(MyOptions.SectionName))
+            .ValidateOnStart();
+        
+        builder.Services
+            .AddSingleton<IValidateOptions<MyOptions>, MyOptionsValidator>();
 
         //builder.Services.AddScoped<IValidator<Person>, PersonValidator>();
         //builder.Services.AddFluentValidationAutoValidation();
