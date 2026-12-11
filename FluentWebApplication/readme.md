@@ -3,6 +3,10 @@
 Basic `FluentValidation` Razor pages example
 
 > **Note**
+> 02/14/2026 added `MyOptions` to demonstrate how to validate configuration options using `IValidateOptions<T>`.
+> Now uses NET 11.0 
+
+> **Note**
 > 02/14/2026 added MockedData to load data and removed HasData from the DbContext.
 
 > **Note**
