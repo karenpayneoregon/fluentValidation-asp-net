@@ -24,7 +24,7 @@ public class ListModel : PageModel
         }
     }
 
-    public IList<Person> Person { get;set; } = default!;
+    public IList<Person> Person { get;set; } = null!;
 
     public async Task OnGetAsync()
     {

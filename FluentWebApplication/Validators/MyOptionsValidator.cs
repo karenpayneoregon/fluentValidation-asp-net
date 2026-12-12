@@ -1,25 +1,25 @@
 ﻿using FluentWebApplication.Models;
 using Microsoft.Extensions.Options;
 
-namespace FluentWebApplication.Classes;
+namespace FluentWebApplication.Validators;
 
 /// <summary>
-/// Provides validation logic for <see cref="FluentWebApplication.Models.MyOptions"/> configuration options.
+/// Provides validation logic for <see cref="MyOptions"/> configuration options.
 /// </summary>
 /// <remarks>
-/// This class ensures that the <see cref="FluentWebApplication.Models.MyOptions"/> object adheres to specific
+/// This class ensures that the <see cref="MyOptions"/> object adheres to specific
 /// validation rules, such as required fields and value ranges.
 /// </remarks>
 public sealed class MyOptionsValidator : IValidateOptions<MyOptions>
 {
     /// <summary>
-    /// Validates the specified <see cref="FluentWebApplication.Models.MyOptions"/> instance.
+    /// Validates the specified <see cref="MyOptions"/> instance.
     /// </summary>
     /// <param name="name">
     /// The name of the options instance being validated. This can be <c>null</c>.
     /// </param>
     /// <param name="options">
-    /// The <see cref="FluentWebApplication.Models.MyOptions"/> instance to validate.
+    /// The <see cref="MyOptions"/> instance to validate.
     /// </param>
     /// <returns>
     /// A <see cref="Microsoft.Extensions.Options.ValidateOptionsResult"/> indicating the result of the validation.
